@@ -1,5 +1,5 @@
-- 👋 Hi, I’m @Mystic1412
-- 🎮 I’m interested in game design
+👋 Hi, I’m @Mystic1412
+🎮 I’m interested in game design
 
 
 <!---
